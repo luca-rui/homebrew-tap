@@ -6,6 +6,7 @@ class RgaOcr < Formula
   url "https://files.pythonhosted.org/packages/ec/14/e19de481d39cdf423cd22bfbaba4e807183e65f036f0a423bab12f75d8b2/rga_ocr-0.2.6-py3-none-any.whl"
   sha256 "aeb1a9697492caec5352414f0046b7c2c56eb30e4faa3dae89fe22580af7c4ce"
   license "MIT"
+  revision 1
 
   depends_on :macos
   depends_on "pandoc"
@@ -51,33 +52,33 @@ class RgaOcr < Formula
   preserve_rpath
 
   resource "platformdirs" do
-    url "https://files.pythonhosted.org/packages/5b/be/373cc7341f53bfd3acba3e5db62433fd960a45fcf73ad64a5f4d27e74910/platformdirs-4.14.8-py3-none-any.whl"
-    sha256 "1e34af590de4d978631b751eb2202f2fee4497537a17c1720b12fcf57b331392"
+    url "https://files.pythonhosted.org/packages/3b/e7/fc53dfd2f9469cce9be9c58385bdcdb5087e790c135c9dadd4cc8401bb3d/platformdirs-4.14.9-py3-none-any.whl"
+    sha256 "d0d3a23e7ff282cfa94b77f5a22b81030dcb68ba0430f90c74f4bd8d090782ea"
   end
 
   resource "pyobjc-core" do
-    url "https://files.pythonhosted.org/packages/41/a5/463dc32a6c32cff57b4678298a13cd830d7ab09cfec3d7e80f20a2f414fd/pyobjc_core-13.0-cp314-cp314-macosx_10_15_universal2.whl"
-    sha256 "fe470bd7b8163b4b8d216b1ebe5b227f01c0fa1c4e0085d7ccade269dec02bb0"
+    url "https://files.pythonhosted.org/packages/1d/91/3022d410b18feb976ddd76ebc996f876de19d0e8aba9666ad7709048863f/pyobjc_core-13.1-cp314-cp314-macosx_10_15_universal2.whl"
+    sha256 "46f7e1cbc9280c2ec6affb8d7ff463912c8f19b4718ae94add0f392340180125"
   end
 
   resource "pyobjc-framework-Cocoa" do
-    url "https://files.pythonhosted.org/packages/b4/bb/f683ec329180e1931c8d592c882defebca8810e019cf4bc8727fa36b7d89/pyobjc_framework_cocoa-13.0-cp314-cp314-macosx_10_15_universal2.whl"
-    sha256 "88be6d452e7531f695ce6d41428aa74bcaade9ddbc50af592419b9f2fbb7c879"
+    url "https://files.pythonhosted.org/packages/13/ce/c98b78f33937457d46c74cf696e2fd6d9f295c1f65bb45be039bef2ee8ca/pyobjc_framework_cocoa-13.1-cp314-cp314-macosx_10_15_universal2.whl"
+    sha256 "72f64c1990c424ccaa5ebc3014860220003b28269c41e35b0ad9f104e84baa43"
   end
 
   resource "pyobjc-framework-CoreML" do
-    url "https://files.pythonhosted.org/packages/63/bc/b4d271a3f295dc03926e1ef2a3e14140f77c9227ee55be2f4efcac896728/pyobjc_framework_coreml-13.0-cp314-cp314-macosx_10_15_universal2.whl"
-    sha256 "de28b771adc331f875bd755b0873a95895fe668eb22b9215a3bb71747f77c445"
+    url "https://files.pythonhosted.org/packages/12/da/69b6290d8da15bf3b81887da0b60c92a092e3a34525506318942570398b1/pyobjc_framework_coreml-13.1-cp314-cp314-macosx_10_15_universal2.whl"
+    sha256 "75fa60e465650c049f1135f7802998d67bb44661df347c6a66669d09dba23961"
   end
 
   resource "pyobjc-framework-Quartz" do
-    url "https://files.pythonhosted.org/packages/a4/4c/54f6d14e1e78543dfc146f04fc4f11897a937530cec256a487803437f137/pyobjc_framework_quartz-13.0-cp314-cp314-macosx_10_15_universal2.whl"
-    sha256 "ea179def24ffbdd61e43e7c33a0cb2b2d79c7cb39fa8d212ab87c964702e5f87"
+    url "https://files.pythonhosted.org/packages/d0/8f/3392e60db26d5cd28a83966d2ce7b1581d748681e054df4f2864f488b72d/pyobjc_framework_quartz-13.1-cp314-cp314-macosx_10_15_universal2.whl"
+    sha256 "00c8a1d2b3927b6cdff43af3cbbe1e19cb78c8eefd277f66ec9b35cfd575537a"
   end
 
   resource "pyobjc-framework-Vision" do
-    url "https://files.pythonhosted.org/packages/6d/d0/e76f1d66875302e9c15db7c008d061b970b659fba6792bafc4bff13cc220/pyobjc_framework_vision-13.0-cp314-cp314-macosx_10_15_universal2.whl"
-    sha256 "cef65bfbb399fcebb755ee79f6ec3aab78c925292073ae8daf4244bdd85ed938"
+    url "https://files.pythonhosted.org/packages/a1/da/b45146e14b21bd1bac163e0ab681086101b8f5a146d8b5c078dbb7a6a85e/pyobjc_framework_vision-13.1-cp314-cp314-macosx_10_15_universal2.whl"
+    sha256 "010fcff659e2eefa2dea1711cb0b74f93cb680939d981ff6f4393de943fe3a9b"
   end
 
   def install
